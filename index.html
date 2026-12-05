@@ -1,1 +1,27 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>نماذج تصميم مواقع | عبدالرحمن</title><link rel="stylesheet" href="bootstrap.rtl.min.css"><style>body{font-family:"Noto Kufi Arabic","Noto Sans Arabic",sans-serif;background:#f7f7f7}</style></head><body><div class="container py-5" style="max-width:720px"><h1 class="mb-2">نماذج تصميم مواقع</h1><p class="text-muted mb-4">عبدالرحمن (مانو) | مطور ومصمم مواقع ويب. كل الصفحات دي نماذج تصميم للعرض فقط ومش لعملاء حقيقيين.</p><div class="list-group"><a class="list-group-item list-group-item-action" href="repair.html">صفحة هبوط لمحل صيانة موبايلات (نموذج)</a><a class="list-group-item list-group-item-action" href="cafe.html">صفحة كافيه مع منيو (نموذج)</a><a class="list-group-item list-group-item-action" href="clinic.html">موقع عيادة أسنان (نموذج)</a></div></div></body></html>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نماذج تصميم مواقع | عبدالرحمن</title><link id="bs" rel="stylesheet" href="bootstrap.rtl.min.css"><style>
+body{font-family:"Noto Kufi Arabic","Noto Sans Arabic","Noto Sans",Arial,sans-serif;color:#222}
+html[dir=ltr] body{font-family:"Noto Sans",Arial,sans-serif}
+.hero{background:#222;color:#fff;padding:90px 0}.hero h1{font-weight:800}
+.btn-main{background:#222;color:#fff;border:0;padding:12px 28px;border-radius:30px}
+.card-x{border:0;box-shadow:0 4px 18px rgba(0,0,0,.08);border-radius:16px;height:100%}
+.ico{width:56px;height:56px;border-radius:50%;background:#222;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:12px}
+.tag{position:fixed;bottom:0;inset-inline-start:0;background:#000;color:#fff;font-size:12px;padding:3px 10px;z-index:9;border-radius:0 8px 0 0}
+footer{background:#111;color:#bbb;padding:28px 0}
+</style></head><body><div class="tag" data-i="tag"></div>
+<nav class="navbar bg-white shadow-sm"><div class="container"><a class="navbar-brand fw-bold" href="index.html" data-i="brand"></a>
+<div class="d-flex align-items-center gap-3"><button id="lang" class="btn btn-sm btn-outline-dark" type="button">EN</button></div></div></nav>
+<div class="container py-5" style="max-width:720px"><h1 class="mb-2" data-i="h"></h1><p class="text-muted mb-4" data-i="p"></p><div class="list-group"><a class="list-group-item list-group-item-action" href="repair.html" data-i="a"></a><a class="list-group-item list-group-item-action" href="cafe.html" data-i="b"></a><a class="list-group-item list-group-item-action" href="clinic.html" data-i="c"></a></div></div>
+<footer><div class="container text-center" data-i="foot"></div></footer>
+<script>
+var T={"ar": {"title": "نماذج تصميم مواقع | عبدالرحمن", "h": "نماذج تصميم مواقع", "p": "عبدالرحمن (مانو) | مطور ومصمم مواقع ويب. كل الصفحات دي نماذج تصميم للعرض فقط ومش لعملاء حقيقيين.", "a": "صفحة هبوط لمحل صيانة موبايلات (نموذج)", "b": "صفحة كافيه مع منيو (نموذج)", "c": "موقع عيادة أسنان (نموذج)", "tag": "نموذج تصميم", "foot": "© 2026", "brand": "عبدالرحمن"}, "en": {"title": "Website design samples | Abdelrahman", "h": "Website design samples", "p": "Abdelrahman (Mano) | Web designer and developer. These pages are design samples for demonstration only, not real client work.", "a": "Mobile repair shop landing page (sample)", "b": "Cafe page with a menu (sample)", "c": "Dental clinic website (sample)", "tag": "Design sample", "foot": "© 2026", "brand": "Abdelrahman"}};
+function setLang(l){var d=T[l];document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+document.getElementById("bs").href=l==="ar"?"bootstrap.rtl.min.css":"bootstrap.min.css";
+document.querySelectorAll("[data-i]").forEach(function(e){var k=e.getAttribute("data-i");if(d[k]!==undefined)e.textContent=d[k];});
+document.querySelectorAll("[data-p]").forEach(function(e){e.placeholder=d[e.getAttribute("data-p")];});
+document.title=d.title;document.getElementById("lang").textContent=l==="ar"?"EN":"AR";
+try{localStorage.setItem("lang",l)}catch(e){}}
+var cur="ar";try{cur=localStorage.getItem("lang")||(location.hash==="#en"?"en":"ar")}catch(e){}
+document.getElementById("lang").onclick=function(){setLang(document.documentElement.lang==="ar"?"en":"ar")};
+setLang(location.hash==="#en"?"en":cur);
+</script></body></html>
